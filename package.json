@@ -1,0 +1,57 @@
+{
+  "name": "@kne/fastify-app-env-distribution",
+  "version": "0.1.0",
+  "description": "应用中心环境变量分发插件：机器身份、env/resolve 接口",
+  "main": "index.js",
+  "scripts": {
+    "init": "husky",
+    "build:md": "npx @kne/md-doc",
+    "start:md": "npx @kne/md-doc --watch",
+    "prettier": "prettier --config .prettierrc --write '{libs/**/*,index}.{js,jsx,ts,tsx,json,css,scss}'",
+    "lint-staged": "npx lint-staged",
+    "test": "mocha \"test/**/*.test.js\""
+  },
+  "lint-staged": {
+    "{libs/**/*,index}.{js,jsx,ts,tsx,json,css,scss}": [
+      "prettier --config .prettierrc --write",
+      "git add"
+    ]
+  },
+  "files": [
+    "index.js",
+    "libs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kne-union/fastify-app-env-distribution.git"
+  },
+  "keywords": [],
+  "author": "linzp",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kne-union/fastify-app-env-distribution/issues"
+  },
+  "homepage": "https://github.com/kne-union/fastify-app-env-distribution#readme",
+  "peerDependencies": {
+    "@kne/fastify-app-secrets": "*",
+    "@kne/fastify-namespace": "*",
+    "@kne/fastify-sequelize": "*",
+    "fastify-plugin": ">=5"
+  },
+  "devDependencies": {
+    "@fastify/env": "^5.0.2",
+    "@kne/fastify-app-env-audit": "^0.1.0",
+    "@kne/fastify-app-secrets": "^0.1.0",
+    "@kne/fastify-namespace": "^1.2.1",
+    "@kne/fastify-sequelize": "^3.0.6",
+    "chai": "^5.1.0",
+    "fastify": "^5.4.0",
+    "fastify-plugin": "^5.0.1",
+    "husky": "^9.0.11",
+    "mocha": "^11.0.0",
+    "nodemon": "^3.1.3",
+    "prettier": "^3.2.5",
+    "sqlite3": "^5.1.7"
+  },
+  "peerDependenciesMeta": {}
+}
